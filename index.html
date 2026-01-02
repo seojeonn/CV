@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>CV - Pablo Montecinos</title>
+        <link rel="stylesheet" href="css/styles.css" />
+    </head>
+    <body>
+        <div class="page">
+
+            <div class="top-row">
+            <div class="profile-card">
+            <div class="about-card">
+            <div class="about-title">About Me</div>
+            <ul id="aboutList">
+                <li></li>
+            </ul>
+            </div>
+
+            <div class="contacts-block">
+                <h3>Contact</h3>
+            <div id="contactsContainer" class="contacts-list"></div>
+            </div>
+        </div>
+
+            <div class="name-block">
+                <h1 id="heroName">First name Last name</h1>
+                <p id="heroRole" class="hero-role">Título</p>
+            </div>
+        </div>
+
+        <div class="layout">
+            <aside class="side">
+            <div class="side-card">
+                <h3>Skills</h3>
+                <div id="skills" class="skill-list"></div>
+
+                <div id="skillsNote" class="skills-note">
+                    <p id="skillNote0" class="skill-note-line"></p>
+                    <p id="skillNote1" class="skill-note-line"></p>
+                    <p id="skillNote2" class="skill-note-line"></p>
+                </div>
+            </div>
+
+
+            <div class="side-card">
+                <h3>Education</h3>
+            <div id="educationSide"></div>
+            </div>
+            </aside>
+
+            <main class="main">
+                <section class="section">
+                    <h2 id="mainListTitle">Subjects Passed</h2>
+                    <ul id="summaryList" class="summary-list"></ul>
+                </section>
+
+                <section class="section comments">
+                    <h2>Comments</h2>
+                    <div id="commentsStatus" class="status">Loading comments...</div>
+                    <div id="commentsList"></div>
+
+                    <form id="commentForm" class="comment-form">
+                        <textarea id="commentText" placeholder="Write a comment..." required></textarea>
+                        <input id="commentName" type="text" placeholder="Your name (optional)" />
+                        <button type="submit" class="btn">Send comment</button>
+                    </form>
+                </section>
+            </main>
+            </div>
+        </div>
+
+        <script src="js/app.js"></script>
+    </body>
+</html>

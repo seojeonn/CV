@@ -1,0 +1,90 @@
+{
+    "name": "Pablo Andrés Montecinos Vargas",
+        "title": "Student of Computer Engineering",
+        "about": "Student of Computer Engineering at Universidad de Playa Ancha, with interest in web application development, interface design, application of technical skills and problem-solving. This CV highlights the courses taken and those currently being taken.",
+    "summary": {
+    "approved_courses": [
+        "Introduction to Engineering",
+        "Use of ICTs for academic life",
+        "English I",
+        "Initial Programming",
+        "Algebra",
+        "Algebra Workshop",
+        "Web Technologies",
+        "English II",
+        "English III",
+        "English IV",
+        "Advanced Programming",
+        "Linear Algebra",
+        "Differential Calculus",
+        "Differential Calculus Workshop",
+        "Structured Programming",
+        "Oral and Written Communication Skills",
+        "Integral Calculus",
+        "IT Project Management",
+        "Electromagnetism",
+        "Multivariable Calculus",
+        "Web Programming",
+        "Chemistry",
+        "Information Systems",
+        "Data Structures"
+    ]
+    },
+    "education": [
+        {
+            "school": "Universidad de Playa Ancha",
+            "degree": "Computer Engineering",
+            "year": "2023 - Present"
+        }
+    ],
+    "working_skills": [
+        {
+            "name": "Front-End",
+            "level": 70
+        },
+        {
+            "name": "Back-End",
+            "level": 60
+        }
+    ],
+    "contacts": [
+        {
+            "label": "Email",
+            "value": "aespabunny@gmail.com",
+            "photo": "images/gmail.png"
+        },
+        {
+            "label": "Phone",
+            "value": "+56 9 5451 9059",
+            "photo": "images/phone.png"
+        },
+        {
+            "label": "LinkedIn",
+            "value": "https://www.linkedin.com/in/pablo-montecinos-vargas-a889062b7/",
+            "photo": "images/linkedin.png"
+        },
+        {
+            "label": "GitHub",
+            "value": "https://github.com/seojeonn",
+            "photo": "images/github.png"
+        },
+        {
+            "label": "Location",
+            "value": "Valparaíso, Chile",
+            "photo": "images/location.png"
+        }
+    ],
+    "links": [
+        {
+            "label": "GitHub",
+            "url": "https://github.com/seojeonn"
+        }
+    ],
+    "projects": [],
+    "experience": [],
+    "skills_note": [
+        "Proficiency in web development tools such as HTML, CSS, JavaScript, and associated frameworks.",
+        "Explanation of work processes both in documentation and presentations.",
+        "Learning new technologies through self-study."
+    ] 
+}
